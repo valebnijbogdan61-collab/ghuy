@@ -414,7 +414,7 @@ void main() {
         }
         if (g.sparkOn && g.scene == 3) {
             GLES30.glUniform3f(uTint, 1f, 0.7f, 0.2f); GLES30.glUniform1f(uBoost, 2f)
-            val u = min(1f, g.sparkT / 10f)
+            val u = kotlin.math.min(1f, g.sparkT / 10f)
             for (d in Lab2Data.dyna) {
                 val m = FloatArray(16); Matrix.setIdentityM(m, 0)
 Matrix.translateM(m, 0, Lab2Data.COMP_X.toFloat() - 0.2f + (d[0].toFloat() - Lab2Data.COMP_X.toFloat() + 0.2f) * u.toFloat(), 0.7f, Lab2Data.COMP_Z.toFloat() + (d[1].toFloat() - Lab2Data.COMP_Z.toFloat()) * u.toFloat())
