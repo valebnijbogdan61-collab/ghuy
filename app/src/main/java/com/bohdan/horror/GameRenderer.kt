@@ -417,7 +417,7 @@ void main() {
             val u = min(1f, g.sparkT / 10f)
             for (d in Lab2Data.dyna) {
                 val m = FloatArray(16); Matrix.setIdentityM(m, 0)
-                Matrix.translateM(m, 0, Lab2Data.COMP_X - 0.2f + (d[0] - Lab2Data.COMP_X + 0.2f) * u, 0.7f, Lab2Data.COMP_Z + (d[1] - Lab2Data.COMP_Z) * u)
+                Matrix.translateM(m, 0, Lab2Data.COMP_X.toFloat() - 0.2f + (d[0].toFloat() - Lab2Data.COMP_X.toFloat() + 0.2f) * u, 0.7f, Lab2Data.COMP_Z.toFloat() + (d[1].toFloat() - Lab2Data.COMP_Z.toFloat()) * u)
                 Matrix.scaleM(m, 0, 0.35f, 0.35f, 0.35f)
                 gibModel.draw(shader, vp, m)
             }
